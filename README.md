@@ -63,4 +63,4 @@ Open `ulam.svg` in a web browser.
 
 ## About
 
-Made by Vedant Garg, a first-year Electrical Engineering student at IIT Roorkee.
+Made by Vedant Garg.
