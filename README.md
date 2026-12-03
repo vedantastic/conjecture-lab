@@ -20,7 +20,6 @@ Work in progress, started December 2026 as a project for SDSLabs Winter of Code.
 | `conjecture-lab-prototype.cpp` | Tests three claims that turn out to be false |
 | `unbroken-claims.cpp` | Checks Goldbach, Collatz and Legendre up to a limit |
 | `ulam-spiral.cpp` | Writes `ulam.svg`, a spiral of the primes |
-| `prime-speed-test.cpp` | Compares three ways of testing for primes |
 
 ## How to run
 
@@ -48,7 +47,7 @@ g++ -std=c++17 ulam-spiral.cpp -o ulam
 ./ulam
 ```
 
-Open `ulam.svg` in a web browser.
+Enter a size such as 201, then open `ulam.svg` in a web browser.
 
 ![Ulam spiral](ulam-preview.png)
 
@@ -59,8 +58,8 @@ Open `ulam.svg` in a web browser.
 - [ ] Command-line flags and simple tests
 - [ ] User-typed formulas (needs an expression parser)
 - [ ] Miller-Rabin primality test and big-number handling
-- [ ] Timing table comparing the speed-ups
+- [ ] Show the largest safe n and a time estimate for each formula
 
 ## About
 
-Made by Vedant Garg.
+Made by Vedant Garg, a first-year Electrical Engineering student at IIT Roorkee.
