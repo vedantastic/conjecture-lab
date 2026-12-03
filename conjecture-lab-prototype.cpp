@@ -1,5 +1,3 @@
-// Conjecture Lab - tiny prototype (C++, first-semester concepts only)
-// Idea: test a famous "always prime" claim and hunt for the first counterexample.
 #include <iostream>
 using namespace std;
 
